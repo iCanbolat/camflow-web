@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["TEAMID.com.camflow"],
+        "components": [
+          {
+            "/": "/invite/*",
+            "comment": "CamFlow org invite links. Replace TEAMID with the 10-character Apple Team ID (developer.apple.com - Membership) before going live."
+          }
+        ]
+      }
+    ]
+  }
+}
